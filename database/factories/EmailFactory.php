@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Database\Factories;
 
-use App\Models\Email;
+use Liberu\CRM\EmailProductivity\Models\Email;
 use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Liberu\Foundation\Organizations\Models\Team;
